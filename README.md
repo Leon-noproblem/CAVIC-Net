@@ -4,4 +4,4 @@ CAVIC-Net segments retinal arteries and veins and detects arteriovenous crossing
 
 ## Code availability
 
-We will release the source code in this repository upon publication of the paper.
+The source code will be available upon publication.
