@@ -1,0 +1,12 @@
+# Python 3.10
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.57.3
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors>=0.4.3,<1
+numpy==1.26.4
+scipy==1.15.3
+scikit-image==0.25.1
+Pillow==10.4.0
+tqdm==4.67.1
